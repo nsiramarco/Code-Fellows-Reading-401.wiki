@@ -32,4 +32,4 @@
 
 [Cloud Controls Matrix (CCM)](https://cloudsecurityalliance.org/research/cloud-controls-matrix/)
 
-[CSA Security Guidance for Cloud Computing](https://cloudsecurityalliance.org/research/guidance/)t so special?
+[CSA Security Guidance for Cloud Computing](https://cloudsecurityalliance.org/research/guidance/)
